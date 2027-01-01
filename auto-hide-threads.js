@@ -166,7 +166,7 @@
 
         panel.innerHTML = `
             <h2 style="margin:0 0 4px;font-size:18px;">Thread hiding filters</h2>
-            <p style="margin:0 0 16px;color:#666;font-size:12px;">One entry per line. Changes are saved locally and applied after reloading the page.</p>
+            <p style="margin:0 0 16px;color:#666;font-size:12px;">One entry per line or comma-separated. Changes are saved locally and applied after reloading the page.</p>
 
             <label style="display:block;font-weight:600;margin-bottom:4px;">Score threshold</label>
             <p style="margin:0 0 6px;color:#666;font-size:12px;">Hide threads whose score is <em>lower</em> than this number. Leave empty to disable score filtering.</p>
@@ -202,7 +202,7 @@
 
         function parseLines(textarea) {
             return textarea.value
-                .split(/\r?\n/)
+                .split(/[\r\n,]+/)
                 .map(s => s.trim())
                 .filter(s => s.length > 0);
         }

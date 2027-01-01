@@ -40,8 +40,8 @@ Click **⚙ Hide Filters** in the bottom-right corner of the forum page. The mod
 | Field | Description | Format |
 | --- | --- | --- |
 | **Score threshold** | Hide threads with a score *lower* than this number. Leave empty to disable score filtering. | Integer |
-| **Retailers (tags) to hide** | Hide threads whose retailer tag contains any of these names. | One per line |
-| **Title keywords to hide** | Hide threads whose title contains any of these words/phrases. | One per line |
+| **Retailers (tags) to hide** | Hide threads whose retailer tag contains any of these names. | One per line or comma-separated |
+| **Title keywords to hide** | Hide threads whose title contains any of these words/phrases. | One per line or comma-separated |
 
 Matching is case-insensitive substring matching:
 
